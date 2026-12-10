@@ -13,6 +13,7 @@ export const RESUME_URL: string | null = null;
 /** Nav order defines the section numbers used in the headings. */
 export const SECTIONS = [
   { label: "Projects", id: "projects" },
+  { label: "Skills", id: "skills" },
   { label: "Stack", id: "techstack" },
   { label: "Research", id: "research" },
   { label: "Contact", id: "contact" },
