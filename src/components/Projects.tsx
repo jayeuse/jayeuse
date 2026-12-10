@@ -48,6 +48,7 @@ const projects: Project[] = [
       "Personal Kanban boards with custom card types, tags and card history.",
     tech: ["Next.js", "Supabase"],
     github: "https://github.com/jayeuse/sprintban",
+    live: "https://sprintban.vercel.app/sign-in",
   },
 ];
 
