@@ -2,6 +2,7 @@ import { MotionConfig } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Projects from './components/Projects';
+import AgentSkills from './components/AgentSkills';
 import TechStack from './components/TechStack';
 import Research from './components/Research';
 import Footer from './components/Footer';
@@ -26,6 +27,7 @@ function App() {
           <main id="content" className="relative z-10">
             <Hero />
             <Projects />
+            <AgentSkills />
             <TechStack />
             <Research />
           </main>
