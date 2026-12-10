@@ -50,8 +50,8 @@ PROFILE = [
     ("status", "open to backend internships & junior roles", "prompt"),
 ]
 NOW = [
-    ("building", "OpenSlate, a no-code workspace"),
-    ("running", "Shorekeeper, an LLM + RAG bot"),
+    ("building", "SlateOps, a no-code system"),
+    ("crafting", "ciac, LLM context compiler"),
     ("studying", "query tuning & indexing"),
     ("learning", "CI/CD, monitoring, backups"),
     ("school", "BSIT @ PLP, class of 2027"),
