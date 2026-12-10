@@ -10,7 +10,16 @@
 
 Hey, I'm Ceejay, a BSIT student from Pasig who would rather design the schema than the landing page. I build APIs with **FastAPI** on top of **PostgreSQL**, and I care about the parts that keep a system honest after launch: sign-in, role-based access, audit logs, and backups you can actually restore.
 
-Right now that means **[OpenSlate](https://github.com/jayeuse/openslate)**, a self-hosted workspace that lets any organization set up its own internal system without code, and **[Shorekeeper](https://github.com/jayeuse/shorekeeper-bot)**, an LLM bot that answers from real sources with RAG and remembers users in PostgreSQL.
+### Highlights
+
+**[SlateOps](https://github.com/jayeuse/slateops)** is a self-hosted system that an organization shapes to its own structure, without code. You lay out departments, tables and links on a canvas, then publish them into one workspace with records, boards, messages, role-based access and nightly encrypted backups. It installs on one Windows PC in the office. Built with FastAPI, PostgreSQL (self-hosted Supabase), Next.js and Docker.
+
+**[ciac](https://github.com/jayeuse/ciac)** (Context Interpreter and Compiler) is a Python library that gives language models memory. It compiles raw input into typed records and renders token-budgeted, KV-cache-friendly context blocks. SQLite with full-text and vector search is the default store, and you can plug in your own database.
+
+### Other projects
+
+- **[sql-proctor](https://github.com/jayeuse/sql-proctor)**: web-based SQL practical exams with classroom codes, sandboxed query execution and automatic grading. Next.js, Laravel, PostgreSQL and MariaDB.
+- **[sprintban](https://github.com/jayeuse/sprintban)**: personal Kanban boards with custom card types, tags and card history. Next.js and Supabase.
 
 ### Stack
 
@@ -67,7 +76,7 @@ Right now that means **[OpenSlate](https://github.com/jayeuse/openslate)**, a se
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg">
-  <img alt="What I am doing now: building OpenSlate, running Shorekeeper, studying query tuning and indexing, learning CI/CD, monitoring and backups, BSIT at PLP, class of 2027." src="assets/now-dark.svg">
+  <img alt="What I am doing now: building SlateOps and ciac, studying query tuning and indexing, learning CI/CD, monitoring and backups, BSIT at PLP, class of 2027." src="assets/now-dark.svg">
 </picture>
 </p>
 
