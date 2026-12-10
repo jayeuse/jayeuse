@@ -21,6 +21,10 @@ Hey, I'm Ceejay, a BSIT student from Pasig who would rather design the schema th
 - **[sql-proctor](https://github.com/jayeuse/sql-proctor)**: web-based SQL practical exams with classroom codes, sandboxed query execution and automatic grading. Next.js, Laravel, PostgreSQL and MariaDB.
 - **[sprintban](https://github.com/jayeuse/sprintban)**: personal Kanban boards with custom card types, tags and card history. Next.js and Supabase.
 
+### Agent skills
+
+13 agent skills for building and running web applications, in [jayeuse/skills](https://github.com/jayeuse/skills). Install them with `npx skills add jayeuse/skills`.
+
 ### Stack
 
 <table>
