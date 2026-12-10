@@ -15,22 +15,39 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "OpenSlate",
-    type: "No-code workspace",
+    title: "SlateOps",
+    type: "No-code system",
     description:
-      "An all-in-one workspace where any organization sets up its own internal system without code. It has role-based sign-in, real-time team chat, task boards, file sharing, audit logs, and backups.",
-    tech: ["Next.js", "FastAPI", "PostgreSQL", "Supabase"],
+      "A self-hosted system that an organization shapes to its own structure, without code. You lay out departments, tables and links on a canvas, then publish them into one workspace with records, boards, messages, role-based access and nightly encrypted backups.",
+    tech: ["FastAPI", "PostgreSQL", "Supabase", "Next.js", "Docker"],
     status: "In development",
-    github: "https://github.com/jayeuse/openslate",
+    github: "https://github.com/jayeuse/slateops",
     live: "https://openslate-website.vercel.app/",
   },
   {
-    title: "AI Orchestration Wrapper",
-    type: "AI infrastructure",
+    title: "ciac",
+    type: "LLM context compiler",
     description:
-      "A self-hosted, model-agnostic layer for local or cloud LLMs. It answers from real sources through hybrid-search RAG and trust-ranked web search, and keeps long-term user memory in PostgreSQL.",
-    tech: ["Python", "FastAPI", "PostgreSQL", "Docker", "React"],
-    github: "https://github.com/jayeuse/shorekeeper-bot",
+      "A Python library that gives language models memory. It compiles raw input into typed records and renders token-budgeted, KV-cache-friendly context blocks.",
+    tech: ["Python", "SQLite"],
+    status: "In development",
+    github: "https://github.com/jayeuse/ciac",
+  },
+  {
+    title: "sql-proctor",
+    type: "SQL practical exams",
+    description:
+      "Web-based SQL practical exams with classroom codes, sandboxed query execution and automatic grading.",
+    tech: ["Next.js", "Laravel", "PostgreSQL", "MariaDB"],
+    github: "https://github.com/jayeuse/sql-proctor",
+  },
+  {
+    title: "sprintban",
+    type: "Kanban boards",
+    description:
+      "Personal Kanban boards with custom card types, tags and card history.",
+    tech: ["Next.js", "Supabase"],
+    github: "https://github.com/jayeuse/sprintban",
   },
 ];
 
